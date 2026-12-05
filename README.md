@@ -138,4 +138,9 @@ Source/
 Tests/RenderTests.cpp  offline tests and demo renders
 ```
 
+## License
+
+Juniper 6 is free software under the GNU Affero General Public License v3.0 (see `LICENSE`), the open-source
+licence of the JUCE framework it is built on.
+
 "Juno" is a trademark of Roland Corporation. This project is not affiliated with or endorsed by Roland.
